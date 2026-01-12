@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: consumer
+
+  cloud:
+    function:
+      definition: riderLocationConsumer
+    stream:
+      bindings:
+        riderLocationConsumer-in-0:
+          destination: test-topic
+          group: ${spring.application.name}
+
+server:
+  port: 8081

@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: producer
+
+  cloud:
+    function:
+      definition: riderLocationSupplier
+    stream:
+      bindings:
+        riderLocationSupplier-out-0:
+          destination: test-topic
+          content-type: application/json
